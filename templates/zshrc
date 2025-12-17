@@ -53,7 +53,7 @@ function title() {
 
 #############################################################
 # Custom aliases
-alias cat='batcat'
+alias cat='bat'
 alias mi='micro'
 alias ls='ls --color=auto --group-directories-first'
 alias ll='ls -l'
